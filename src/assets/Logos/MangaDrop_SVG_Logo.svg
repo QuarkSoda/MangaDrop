@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1080" height="1080" viewBox="0 0 1080 1080" xml:space="preserve">
+<desc>Created with Fabric.js 6.5.3</desc>
+<defs>
+</defs>
+<g transform="matrix(6.1479 0 0 6.1479 540.3177 504.0013)"  >
+<path style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: rgb(87,57,254); fill-rule: nonzero; opacity: 1;" vector-effect="non-scaling-stroke"  transform=" translate(-80, -81.5)" d="M 80 7 C 62 45 17 75 17 109 C 17 134.9574 45.2061 156 80 156 C 114.7939 156 143 134.9574 143 109 C 143 75 98 45 80 7 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(5.919 0 0 5.919 540 749.0775)" style=""  >
+		<text xml:space="preserve" font-family="sans-serif" font-size="48" font-style="normal" font-weight="bold" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1; white-space: pre;" ><tspan x="-24" y="15.0787" >滴</tspan></text>
+</g>
+<g transform="matrix(2.1621 0 0 2.1621 525.5832 339.9309)" style=""  >
+		<text xml:space="preserve" font-family="sans-serif" font-size="48" font-style="normal" font-weight="bold" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1; white-space: pre;" ><tspan x="-24" y="15.0787" >漫</tspan></text>
+</g>
+<g transform="matrix(2.9541 0 0 2.9541 539.9989 504)" style=""  >
+		<text xml:space="preserve" font-family="sans-serif" font-size="48" font-style="normal" font-weight="bold" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1; white-space: pre;" ><tspan x="-24" y="15.0787" >画</tspan></text>
+</g>
+</svg>

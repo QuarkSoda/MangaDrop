@@ -1,0 +1,40 @@
+.header {
+    width: 100%;
+    background-color: var(--darkBg1);
+}
+
+.navbar {
+    background-color: var(--darkBg1);
+    color: var(--sepia1);
+    display: flex;
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.mangadrop-title-container {
+    margin-top: 40px;
+}
+
+.icon-lists {
+    display: flex;
+    flex-direction: column;
+    color: var(--sepia1);
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+}
+
+.mangadrop-logo-container {
+    margin-top: auto;
+    margin-bottom: 20px;
+}

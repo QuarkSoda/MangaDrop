@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Primary-color: #0EA5E9;
+    --Secondary-color: #38BDF8;
+    --Accent-color: #FB923C;
+
+    --sepia1: #dedbd5; /* bg1 */
+    --sepia2: #c2bab0; /* bg2 */
+    --sepia3: #b3aaa1; /* notWhite */
+      
+    --darkBg1: #2e2e2e;
+    --darkBg2: #222;
+    --darkInverse1: #222;
+    --darkInverse2: #333;
+    --darkDarker: #222;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
