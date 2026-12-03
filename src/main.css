@@ -24,3 +24,7 @@ a {
     text-decoration: none;
     color: inherit;
 }
+
+body {
+    background-color: var(--sepia1);
+}

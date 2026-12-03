@@ -1,3 +1,4 @@
+import { useState } from "react"
 import "../styles/Navbar.css"
 import Logo from "../assets/Logos/MangaDrop_SVG_Logo.svg"
 import {HouseIcon, 
@@ -6,7 +7,9 @@ import {HouseIcon,
         MagnifyingGlassIcon, 
         QuestionIcon, 
         BookmarkSimpleIcon, 
-        EnvelopeIcon} from "@phosphor-icons/react"
+        EnvelopeIcon,
+        ListIcon,
+        XIcon} from "@phosphor-icons/react"
 
 
 export default function Navbar() {
@@ -15,8 +18,11 @@ export default function Navbar() {
         <header className="header">
             <nav className="navbar">
                 <div className="mangadrop-title-container">
+                    <img src={Logo} alt="MangaDrop logo" width={120} height={40} className="mangadrop-logo" />
                     <p>MangaDrop</p>
                 </div>
+
+                {/*Burger Button*/}
 
                 <ul className="icon-lists">
                     <li><a href="#"><HouseIcon size={25}/>Home</a></li>
@@ -30,7 +36,7 @@ export default function Navbar() {
 
                 <div className="mangadrop-logo-container">
                     <a href="#">
-                        <img src={Logo} alt="MangaDrop logo" width={120} height={40} className="mangadrop-logo" />
+                       
                     </a>
                 </div>
             </nav>
